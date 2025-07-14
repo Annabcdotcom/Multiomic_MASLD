@@ -1,0 +1,209 @@
+source,target,value
+PNPLA3,Lipid Metabolism,26
+GCKR,Glucose Metabolism & Diabetes,11
+TM6SF2,Lipid Metabolism,6
+SOD2,DNA Repair & Tumor Suppression,1
+LPIN1,Lipid Metabolism,1
+KLF6,DNA Repair & Tumor Suppression,1
+ELOVL2,Lipid Metabolism,2
+COL13A1,Cell Structure & Extracellular Matrix,2
+TRIB1,Cell Signaling & Regulation,1
+MBOAT7,Lipid Metabolism,3
+NCAN,Neural Development & Function,4
+POC3,Cell Structure & Extracellular Matrix,4
+GPR120,Cell Signaling & Regulation,1
+FADS2,Lipid Metabolism,1
+MTTP,Lipid Metabolism,1
+PPP1R3B,Glucose Metabolism & Diabetes,3
+LYPLAL1,Glucose Metabolism & Diabetes,3
+TNFA,Inflammation & Immune Response,3
+DIPOQ,Unclassified/Other,2
+MTP,Lipid Metabolism,2
+PDGFA,Cell Signaling & Regulation,1
+FDFT1,Lipid Metabolism,1
+EHBP1L1,Unclassified/Other,1
+IRGM,Inflammation & Immune Response,2
+IL17RA,Inflammation & Immune Response,1
+UGT1A1,Drug Metabolism & Detoxification,1
+PNPLA3,Lipid Metabolism,3
+GCKR,Glucose Metabolism & Diabetes,0
+TM6SF2,Lipid Metabolism,0
+SOD2,DNA Repair & Tumor Suppression,3
+LPIN1,Lipid Metabolism,2
+KLF6,DNA Repair & Tumor Suppression,2
+ELOVL2,Lipid Metabolism,0
+COL13A1,Cell Structure & Extracellular Matrix,0
+TRIB1,Cell Signaling & Regulation,0
+MBOAT7,Lipid Metabolism,0
+NCAN,Neural Development & Function,0
+POC3,Cell Structure & Extracellular Matrix,0
+GPR120,Cell Signaling & Regulation,0
+FADS2,Lipid Metabolism,0
+MTTP,Lipid Metabolism,0
+PPP1R3B,Glucose Metabolism & Diabetes,0
+LYPLAL1,Glucose Metabolism & Diabetes,0
+TNFA,Inflammation & Immune Response,0
+DIPOQ,Unclassified/Other,0
+MTP,Lipid Metabolism,2
+PDGFA,Cell Signaling & Regulation,0
+FDFT1,Lipid Metabolism,0
+EHBP1L1,Unclassified/Other,0
+IRGM,Inflammation & Immune Response,0
+IL17RA,Inflammation & Immune Response,0
+UGT1A1,Drug Metabolism & Detoxification,0
+PNPLA3,Lipid Metabolism,1
+GCKR,Glucose Metabolism & Diabetes,0
+TM6SF2,Lipid Metabolism,0
+SOD2,DNA Repair & Tumor Suppression,1
+LPIN1,Lipid Metabolism,1
+KLF6,DNA Repair & Tumor Suppression,1
+ELOVL2,Lipid Metabolism,0
+COL13A1,Cell Structure & Extracellular Matrix,0
+TRIB1,Cell Signaling & Regulation,0
+MBOAT7,Lipid Metabolism,0
+NCAN,Neural Development & Function,0
+POC3,Cell Structure & Extracellular Matrix,0
+GPR120,Cell Signaling & Regulation,0
+FADS2,Lipid Metabolism,0
+MTTP,Lipid Metabolism,0
+PPP1R3B,Glucose Metabolism & Diabetes,0
+LYPLAL1,Glucose Metabolism & Diabetes,0
+TNFA,Inflammation & Immune Response,0
+DIPOQ,Unclassified/Other,0
+MTP,Lipid Metabolism,0
+PDGFA,Cell Signaling & Regulation,0
+FDFT1,Lipid Metabolism,0
+EHBP1L1,Unclassified/Other,0
+IRGM,Inflammation & Immune Response,0
+IL17RA,Inflammation & Immune Response,0
+UGT1A1,Drug Metabolism & Detoxification,0
+PNPLA3,Lipid Metabolism,1
+GCKR,Glucose Metabolism & Diabetes,2
+TM6SF2,Lipid Metabolism,2
+SOD2,DNA Repair & Tumor Suppression,0
+LPIN1,Lipid Metabolism,0
+KLF6,DNA Repair & Tumor Suppression,0
+ELOVL2,Lipid Metabolism,0
+COL13A1,Cell Structure & Extracellular Matrix,2
+TRIB1,Cell Signaling & Regulation,1
+MBOAT7,Lipid Metabolism,0
+NCAN,Neural Development & Function,1
+POC3,Cell Structure & Extracellular Matrix,0
+GPR120,Cell Signaling & Regulation,0
+FADS2,Lipid Metabolism,0
+MTTP,Lipid Metabolism,0
+PPP1R3B,Glucose Metabolism & Diabetes,0
+LYPLAL1,Glucose Metabolism & Diabetes,0
+TNFA,Inflammation & Immune Response,0
+DIPOQ,Unclassified/Other,0
+MTP,Lipid Metabolism,0
+PDGFA,Cell Signaling & Regulation,1
+FDFT1,Lipid Metabolism,1
+EHBP1L1,Unclassified/Other,1
+IRGM,Inflammation & Immune Response,0
+IL17RA,Inflammation & Immune Response,0
+UGT1A1,Drug Metabolism & Detoxification,0
+Lipid Metabolism,MASLD,26
+Glucose Metabolism & Diabetes,MASLD,11
+Lipid Metabolism,MASLD,6
+DNA Repair & Tumor Suppression,MASLD,1
+Lipid Metabolism,MASLD,1
+DNA Repair & Tumor Suppression,MASLD,1
+Lipid Metabolism,MASLD,2
+Cell Structure & Extracellular Matrix,MASLD,2
+Cell Signaling & Regulation,MASLD,1
+Lipid Metabolism,MASLD,3
+Neural Development & Function,MASLD,4
+Cell Structure & Extracellular Matrix,MASLD,4
+Cell Signaling & Regulation,MASLD,1
+Lipid Metabolism,MASLD,1
+Lipid Metabolism,MASLD,1
+Glucose Metabolism & Diabetes,MASLD,3
+Glucose Metabolism & Diabetes,MASLD,3
+Inflammation & Immune Response,MASLD,3
+Unclassified/Other,MASLD,2
+Lipid Metabolism,MASLD,2
+Cell Signaling & Regulation,MASLD,1
+Lipid Metabolism,MASLD,1
+Unclassified/Other,MASLD,1
+Inflammation & Immune Response,MASLD,2
+Inflammation & Immune Response,MASLD,1
+Drug Metabolism & Detoxification,MASLD,1
+Lipid Metabolism,MASH,3
+Glucose Metabolism & Diabetes,MASH,0
+Lipid Metabolism,MASH,0
+DNA Repair & Tumor Suppression,MASH,3
+Lipid Metabolism,MASH,2
+DNA Repair & Tumor Suppression,MASH,2
+Lipid Metabolism,MASH,0
+Cell Structure & Extracellular Matrix,MASH,0
+Cell Signaling & Regulation,MASH,0
+Lipid Metabolism,MASH,0
+Neural Development & Function,MASH,0
+Cell Structure & Extracellular Matrix,MASH,0
+Cell Signaling & Regulation,MASH,0
+Lipid Metabolism,MASH,0
+Lipid Metabolism,MASH,0
+Glucose Metabolism & Diabetes,MASH,0
+Glucose Metabolism & Diabetes,MASH,0
+Inflammation & Immune Response,MASH,0
+Unclassified/Other,MASH,0
+Lipid Metabolism,MASH,2
+Cell Signaling & Regulation,MASH,0
+Lipid Metabolism,MASH,0
+Unclassified/Other,MASH,0
+Inflammation & Immune Response,MASH,0
+Inflammation & Immune Response,MASH,0
+Drug Metabolism & Detoxification,MASH,0
+Lipid Metabolism,Fibrosis,1
+Glucose Metabolism & Diabetes,Fibrosis,0
+Lipid Metabolism,Fibrosis,0
+DNA Repair & Tumor Suppression,Fibrosis,1
+Lipid Metabolism,Fibrosis,1
+DNA Repair & Tumor Suppression,Fibrosis,1
+Lipid Metabolism,Fibrosis,0
+Cell Structure & Extracellular Matrix,Fibrosis,0
+Cell Signaling & Regulation,Fibrosis,0
+Lipid Metabolism,Fibrosis,0
+Neural Development & Function,Fibrosis,0
+Cell Structure & Extracellular Matrix,Fibrosis,0
+Cell Signaling & Regulation,Fibrosis,0
+Lipid Metabolism,Fibrosis,0
+Lipid Metabolism,Fibrosis,0
+Glucose Metabolism & Diabetes,Fibrosis,0
+Glucose Metabolism & Diabetes,Fibrosis,0
+Inflammation & Immune Response,Fibrosis,0
+Unclassified/Other,Fibrosis,0
+Lipid Metabolism,Fibrosis,0
+Cell Signaling & Regulation,Fibrosis,0
+Lipid Metabolism,Fibrosis,0
+Unclassified/Other,Fibrosis,0
+Inflammation & Immune Response,Fibrosis,0
+Inflammation & Immune Response,Fibrosis,0
+Drug Metabolism & Detoxification,Fibrosis,0
+Lipid Metabolism,Severity,1
+Glucose Metabolism & Diabetes,Severity,2
+Lipid Metabolism,Severity,2
+DNA Repair & Tumor Suppression,Severity,0
+Lipid Metabolism,Severity,0
+DNA Repair & Tumor Suppression,Severity,0
+Lipid Metabolism,Severity,0
+Cell Structure & Extracellular Matrix,Severity,2
+Cell Signaling & Regulation,Severity,1
+Lipid Metabolism,Severity,0
+Neural Development & Function,Severity,1
+Cell Structure & Extracellular Matrix,Severity,0
+Cell Signaling & Regulation,Severity,0
+Lipid Metabolism,Severity,0
+Lipid Metabolism,Severity,0
+Glucose Metabolism & Diabetes,Severity,0
+Glucose Metabolism & Diabetes,Severity,0
+Inflammation & Immune Response,Severity,0
+Unclassified/Other,Severity,0
+Lipid Metabolism,Severity,0
+Cell Signaling & Regulation,Severity,1
+Lipid Metabolism,Severity,1
+Unclassified/Other,Severity,1
+Inflammation & Immune Response,Severity,0
+Inflammation & Immune Response,Severity,0
+Drug Metabolism & Detoxification,Severity,0

@@ -1,0 +1,27 @@
+Gene,Function,Disease,,,,,Frequency used in models:,MASLD,MASH,severity,fibrosis
+PNPLA3,Lipid Metabolism,"MASLD, MASH, steatosis severity and fibrosis",,,,,,26,3,1,1
+GCKR,Glucose Metabolism,MASLD & Steatosis severity,,,,,,11,0,2,0
+TM6SF2,Lipid Metabolism,MASLD & Steatosis severity,,,,,,6,0,2,0
+SOD2,DNA Repair & Tumor Suppression,MASLD & MASH,,,,,,1,3,0,1
+LPIN1,Lipid Metabolism,MASLD & MASH,,,,,,1,2,0,1
+KLF6,DNA Repair & Tumor Suppression,MASLD & MASH,,,,,,1,2,0,1
+ELOVL2,Lipid Metabolism,MASLD,,,,,,2,0,0,0
+COL13A1,Cell Structure & Extracellular Matrix,MASLD & Steatosis severity,,,,,,2,0,2,0
+TRIB1,Cell Signaling & Regulation,MASLD & Steatosis severity,,,,,,1,0,1,0
+MBOAT7,Lipid Metabolism,MASLD,,,,,,3,0,0,0
+NCAN,Neural Development & Function,MASLD & Steatosis severity,,,,,,4,0,1,0
+POC3,Cell Structure & Extracellular Matrix,MASLD,,,,,,4,0,0,0
+GPR120,Cell Signaling & Regulation,MASLD,,,,,,1,0,0,0
+FADS2,Lipid Metabolism,MASLD,,,,,,1,0,0,0
+MTTP,Lipid Metabolism,MASLD,,,,,,1,0,0,0
+PPP1R3B,Glucose Metabolism & Diabetes,MASLD,,,,,,3,0,0,0
+LYPLAL1,Glucose Metabolism & Diabetes,MASLD,,,,,,3,0,0,0
+TNFA,Inflammation & Immune Response,MASLD,,,,,,3,0,0,0
+DIPOQ,Unclassified/Other,MASLD,,,,,,2,0,0,0
+MTP,Lipid Metabolism,MASLD & MASH,,,,,,2,2,0,0
+PDGFA,Cell Signaling & Regulation,MASLD & Steatosis severity,,,,,,1,0,1,0
+FDFT1,Lipid Metabolism,MASLD & Steatosis severity,,,,,,1,0,1,0
+EHBP1L1,Unclassified/Other,MASLD & Steatosis severity,,,,,,1,0,1,0
+IRGM,Inflammation & Immune Response,MASLD,,,,,,2,0,0,0
+IL17RA,Inflammation & Immune Response,MASLD,,,,,,1,0,0,0
+UGT1A1,Drug Metabolism & Detoxification,MASLD,,,,,,1,0,0,0
